@@ -26,8 +26,9 @@ I'm a B.Tech Information Technology student at KIET (Class of 2028). I enjoy bui
 
 ## Certifications
 
-- AWS Certified Cloud Practitioner
-- AWS Certified AI Practitioner
+- [AWS Certified CloudOps Engineer – Associate](https://www.credly.com/badges/4f342912-328d-4b8f-b2e0-e7bca070a5bb/public_url)
+- [AWS Certified Cloud Practitioner](https://www.credly.com/badges/1ff3eb0c-3905-4ce6-a156-9600c777e543/public_url)
+- [AWS Certified AI Practitioner](https://www.credly.com/badges/5e970181-caa0-4950-a4ec-3418673b15af/public_url)
 
 ## Problem Solving
 
