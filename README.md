@@ -1,55 +1,38 @@
-<div align="">
 <p align="center">
-  <img src="banner.png" alt="Yash GitHub Banner" width="100%" />
-</p>
-  
-<h1 align="center">Hey, I'm Yash👋</h1>
-<p align="">
-I am a passionate B.Tech student focused on Full Stack Development, Competitive Programming, and Generative AI.
-I enjoy building real-world applications, solving algorithmic problems, and continuously learning modern technologies.
+  <img src="banner.png" alt="Yash Pradeep — GitHub banner" width="100%" />
 </p>
 
-<h1 align="">Currently Working On</h1>
+<h1 align="center">Hey, I'm Yash Pradeep 👋</h1>
+<p align="center">Software Development · Cloud & DevOps · Competitive Programming</p>
 
-- 🤖 Learning Generative AI & LLMs
-- ⚛️ Building scalable Full Stack applications
-- 💻 Solving DSA problems daily
-- 🌱 Contributing to open source
+I'm a B.Tech Information Technology student at KIET (Class of 2028). I enjoy building useful applications, exploring cloud infrastructure and solving algorithmic problems.
 
----
+## Featured Projects
 
-<h1 align="">Tech Stack</h1>
+| Project | What it does |
+| --- | --- |
+| [Rupaiya](https://github.com/yashithub/rupaiya) | Fintech observability and reconciliation simulator using Flask, AWS, Terraform and GitHub Actions. |
+| [LeetCode Coach](https://github.com/yashithub/LeetCode-Coach) · [Live demo](https://leetcodecoach.vercel.app/) | DSA analytics, problem recommendations and AI coaching. |
+| [Matiks Engine](https://github.com/yashithub/matiks-engine) | Arithmetic parsing, local OCR and performance benchmarking. |
+| [Vayu Sense](https://github.com/yashithub/vayu-sense) | Weather and air quality dashboard developed for the Bharatiya Antariksha Hackathon. |
 
-**Languages:** C++, Python, JavaScript, HTML, CSS
+## Technical Skills
 
-**Frontend:** React, Next.js, Tailwind CSS
+- **Languages:** C++, Python, JavaScript, TypeScript
+- **Web:** React, Next.js, Node.js, Express.js, Tailwind CSS
+- **Databases:** MongoDB, MySQL
+- **Cloud & DevOps:** AWS, Terraform, GitHub Actions, CloudWatch
+- **Tools:** Git, GitHub, VS Code
 
-**Backend:** Node.js, Express.js
+## Certifications
 
-**Databases:** MongoDB, MySQL
+- AWS Certified Cloud Practitioner
+- AWS Certified AI Practitioner
 
-**Tools:** Git, GitHub, Figma, VS Code
+## Problem Solving
 
----
-[![](https://github-readme-activity-graph.vercel.app/graph?username=yashithub&theme=react-dark&hide_border=true&area=true)](https://github.com/yashithub)
+[LeetCode](https://leetcode.com/u/Yaash2320/) · [Codeforces](https://codeforces.com/profile/yashpradeep) · [Codolio](https://codolio.com/profile/yash_xd)
 
----
-## 📫 Connect With Me
+## Connect with me
 
-<p align="center" style="display: flex; justify-content: space-between; align-items: center; max-width: 400px; margin: auto;">
-<a href="https://www.linkedin.com/in/yashpradeep23">
-  <img height="50" src="https://user-images.githubusercontent.com/46517096/166973395-19676cd8-f8ec-4abf-83ff-da8243505b82.png" />
-</a>
-<a href="mailto:yashpradeep23@gmail.com">
-  <img height="50" src="https://img.icons8.com/?size=100&id=qyRpAggnV0zH&format=png&color=000000"/>
-</a>
-</p>
-
-<div align="center">
-
-
-<p align="center"> ⭐ <b>Code • Learn • Build • Repeat</b> ⭐ </p>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</p>
-</div>
+[LinkedIn](https://www.linkedin.com/in/yashpradeep23) · [Email](mailto:yashpradeep23@gmail.com)
